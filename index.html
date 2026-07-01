@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HK Singh - Kahani Baccho Ki, Zubaan Bado Ki</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #08088e; padding: 20px; }
+        .container { max-width: 800px; margin: 20px auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); text-align: center; }
+        h1 { color: #b71c1c; margin-bottom: 20px; font-size: 28px; }
+        p { font-size: 17px; line-height: 1.8; color: #333; margin-bottom: 15px; text-align: left; }
+        .tagline { font-size: 20px; font-weight: bold; margin: 25px 0; color: #1976d2; }
+        .btn { background: #d8862b; color: white; padding: 15px 30px; font-size: 18px; border: none; border-radius: 8px; cursor: pointer; margin-top: 20px; }
+        .btn:hover { background: #c27725; }
+        #ageSection { display: none; margin-top: 40px; padding-top: 30px; border-top: 2px dashed #ccc; }
+        #ageSection h2 { color: #2c3e50; }
+        #ageSection input { padding: 12px; font-size: 18px; width: 200px; border: 3px solid #d8862b; border-radius: 8px; text-align: center; }
+        .btn-show { background: #16a085; margin-left: 10px; }
+        .btn-show:hover { background: #138d75; }
+        .note { font-size: 14px; color: #7f8c8d; margin-top: 15px; }
+    </style>
+    <script>
+        function kholoAgeBox() {
+            document.getElementById('ageSection').style.display = 'block';
+            document.getElementById('firstBtn').style.display = 'none'; 
+        }
+        function checkAge() {
+    var age = document.getElementById("age").value;
+    var swagatDiv = document.getElementById("swagatMsg");
+    
+    if(age === "" || age <= 0) {
+        alert("Kripya sahi age daalein");
+        return;
+    }
+    
+    if(age < 18) {
+        swagatDiv.innerHTML = "🌟 Baccha Zone me Aapka Swagat Hai 🌟";
+        swagatDiv.style.display = 'block';
+        setTimeout(function(){
+            window.location.href = "kids.html";  
+        }, 2000);
+    } else {
+        swagatDiv.innerHTML = "💜 Bade Log Zone me Aapka Swagat Hai 💜";
+        swagatDiv.style.display = 'block';
+        setTimeout(function(){
+            window.location.href = "adults.html"; 
+        }, 2000);
+    }
+}
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>English: AUTHOR: HK SINGH</h1>
+        <h1>हिंदी में: लेखक: HK सिंह</h1>
+         <p style="text-align: center;"><b>*Namaste, Main HK Singh* नमस्ते, मैं HK सिंह हूँ।</b></p>
+        <p>Meri kalam ke do panne hain.</p>
+        <p><b>*1. Pehla Panna - Baccho Ke Naam:*</b><br>
+       English = Mera mana hai ki har baccha topper ban sakta hai. Bas use sahi raasta dikhane wala chahiye. Isliye main likhta hu *Success Ki Kahaniyan* - jisme 1 minute me moral mile, aur zindagi ka funda clear ho jaye. Mobile se zyada *mindset* strong banao, yehi sikha ta hu. Mera sapna: Koi baccha meri kahani padh ke bole "Main kar sakta hu! hindi me="Main kar sakta hu!
+       <p></p> हिंदी में =मेरा मना है कि हर बच्चा टॉपर बन सकता है। बस उसे सही रास्ता दिखाने वाला चाहिए। इसलिए मैं लिखता हूं *सफलता की कहानियां* - जिसमें 1 मिनट में मोरल मील, और जिंदगी का फंडा क्लियर हो जाए। मोबाइल से ज्यादा *मानसिकता* मजबूत बनाओ, यही सिखाता हूं। मेरा सपना: कोई बच्चा मेरी कहानी पढ़ के बोले "मैं कर सकता हूं"</p>
+        <p><b>*2. Dusra Panna - Bado Ke Naam:*</b><br>
+       English:-Zindagi ke 40 saal guzame ke baad insaan kya chahta hai? Bas thoda sukoon, thodi izzat, aur koi jo unki sun le. Main wahi likhta hu jo dada-dadi keh nahi paate. Meri *shayari* me unka dard bhi hai, unka pyaar bhi, aur unka tajurba bhi. Kyunki buzurg bojh nahi, *barkat* hote hain.</p>
+       <p></p>हिंदी में:जिंदगी के 40 साल गुजारे के बाद इंसान क्या चाहता है? बस थोड़ा सुकून, थोड़ी इज्जत, और कोई जो उनकी सुन ले। मैं वही लिखता हूं जो दादा-दादी कह नहीं पाता। मेरी *शायरी* में उनका दर्द भी है, उनका प्यार भी, और उनका ताजूरबा भी। क्योंकि बुज़ुर्ग बोझ नहीं, *बरकत* होते हैं।
+        <p><b>*Ek Line Me:*</b> _Baccho ko raah dikhata hu, bado ko ehsaas dilata hu._</p>
+        <div class="tagline">HK Singh: Kahani Baccho Ki, Zubaan Bado Ki</div>
+        <button id="firstBtn" onclick="kholoAgeBox()" class="btn">Content Dekhne Ke Liye Yahan Click Kare →</button>
+        <div id="ageSection">
+            <h2>🎯 Apni Age Enter Karein</h2>
+            <p style="text-align: center;">Humare paas baccho aur bado ke liye alag content hai.<br>
+            Sahi content dekhne ke liye apni age batayein.</p>
+            <div id="swagatMsg" style="display: none;"></div>
+             <input type="number" id="age" placeholder="Age likhein" min="1" max="120">
+            <button class="btn btn-show" onclick="checkAge()">Show Content</button>
+
+            <div class="note">
+                <b>Note:</b> 18 saal se kam = Baccha Zone | 18+ saal = Bade Log Zone
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
+<head>
